@@ -38,10 +38,4 @@ public-service offices.
 
 ![Profile Details](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/0-profile-details.svg)
 
-![Repositories per Language](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/1-repos-per-language.svg)
-
-![Most Used Commit Languages](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/2-most-commit-language.svg)
-
 ![GitHub Stats](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/3-stats.svg)
-
-![Productive Time](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/4-productive-time.svg)
