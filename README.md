@@ -35,5 +35,4 @@ public-service offices.
 - [Connect with me on LinkedIn](https://www.linkedin.com/in/massous-med)
 
 ## 📊 GitHub Statistics
-
-![Profile Details](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/0-profile-details.svg)![GitHub Stats](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/3-stats.svg)
+![](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/highcontrast/3-stats.svg)
