@@ -36,4 +36,4 @@ public-service offices.
 
 ## 📊 GitHub Statistics
 
-![Profile Details](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/0-profile-details.svg) ![GitHub Stats](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/3-stats.svg)
+![Profile Details](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/0-profile-details.svg)![GitHub Stats](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/default/3-stats.svg)
