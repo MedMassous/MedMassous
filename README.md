@@ -33,3 +33,13 @@ public-service offices.
 
 - [View my CV (Français)](https://docs.google.com/document/d/1_jAPXKMU1LPRkQgmQ14Sj4j4nzXp-8S-y7IQlT64FEo/edit?usp=sharing)
 - [Connect with me on LinkedIn](https://www.linkedin.com/in/massous-med)
+
+## 📊 GitHub Statistics
+
+![Profile Details](./profile-summary-card-output/default/1-profile-details.svg)
+
+![Stats](./profile-summary-card-output/default/3-stats.svg)
+
+![Repositories per Language](./profile-summary-card-output/default/2-repos-per-language.svg)
+
+![Productive Time](./profile-summary-card-output/default/4-productive-time.svg)
