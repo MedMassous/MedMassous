@@ -14,8 +14,7 @@ automation, and AWS.
 
 ### [CloudOps Manager](https://github.com/MedMassous/cloudops-manager)
 
-A cloud infrastructure monitoring and management platform built with
-**Next.js, NestJS, and PostgreSQL**.
+A cloud infrastructure management platform built with **NestJS, Next.js, PostgreSQL, Docker, and AWS**. Features server and application management, monitoring, alerts, authentication, and role-based access control.
 
 ### [Doura --- Smart Virtual Queue Platform](https://github.com/Houssemchabbeh/Doura-Smart-Virtual-Queue-Platform-for-Public-Services)
 
