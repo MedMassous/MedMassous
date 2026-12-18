@@ -28,9 +28,11 @@ public-service offices.
 -   AWS fundamentals and cloud infrastructure
 -   Cloud support and infrastructure operations
 
-## CV
+### 📄 My CV
 
-- [View my CV (Français)](https://docs.google.com/document/d/1_jAPXKMU1LPRkQgmQ14Sj4j4nzXp-8S-y7IQlT64FEo/edit?usp=sharing)
+- 🇬🇧 [English Version](https://docs.google.com/document/d/19foZptitWKL7FhptMP2eklhTHYpHYGcGOl-D4qQmL_o/edit?usp=sharing)
+- 🇫🇷 [Version Française](https://docs.google.com/document/d/1HLcfVvPV3AlmaxiIIpCv0DXetYDsXeExSn2yGSVmQpo/edit?usp=sharing)
+  
 - [Connect with me on LinkedIn](https://www.linkedin.com/in/massous-med)
 
 ## 📊 GitHub Statistics
