@@ -9,13 +9,10 @@ automation, and AWS.
 <h2>🏆 Certifications</h2>
 
 <p align="center">
-  <a href="https://www.credly.com/badges/07623716-ce8c-4b42-b3d8-b7ddaf61db20">
     <img src="./assets/rhcsa.png" width="120" alt="RHCSA" />
   </a>
-  <a href="https://www.credly.com/badges/2a290e1d-6aa2-44cc-8a69-985816845055">
     <img src="./assets/rhce.png" width="120" alt="RHCE" />
   </a>
-  <a href="https://www.credly.com/badges/88efa5dd-6c7c-4c06-9e72-798bbf46a98c">
     <img src="./assets/aws-ccp.png" width="120" alt="AWS Certified Cloud Practitioner" />
   </a>
 </p>
