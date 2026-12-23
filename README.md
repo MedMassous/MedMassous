@@ -10,15 +10,9 @@ automation, and AWS.
 
 <p align="center">
     <img src="./assets/rhcsa.png" width="120" alt="RHCSA" />
-  </a>
     <img src="./assets/aws-ccp.png" width="120" alt="AWS Certified Cloud Practitioner" />
-
-  </a>
     <img src="./assets/rhce.png" width="120" alt="RHCE" />
-  </a>
-</p>
 
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="2a290e1d-6aa2-44cc-8a69-985816845055" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 
 ## Projects
 
