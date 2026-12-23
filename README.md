@@ -32,12 +32,12 @@ public-service offices.
 -   AWS fundamentals and cloud infrastructure
 -   Cloud support and infrastructure operations
 
-### 📄 My CV
+###  My CV
 
 - 🇬🇧 [English Version](https://docs.google.com/document/d/19foZptitWKL7FhptMP2eklhTHYpHYGcGOl-D4qQmL_o/edit?usp=sharing)
 - 🇫🇷 [Version Française](https://docs.google.com/document/d/1HLcfVvPV3AlmaxiIIpCv0DXetYDsXeExSn2yGSVmQpo/edit?usp=sharing)
   
 - [Connect with me on LinkedIn](https://www.linkedin.com/in/massous-med)
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 ![](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/highcontrast/3-stats.svg)
