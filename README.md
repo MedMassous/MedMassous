@@ -11,9 +11,10 @@ automation, and AWS.
 <p align="center">
     <img src="./assets/rhcsa.png" width="120" alt="RHCSA" />
   </a>
-    <img src="./assets/rhce.png" width="120" alt="RHCE" />
-  </a>
     <img src="./assets/aws-ccp.png" width="120" alt="AWS Certified Cloud Practitioner" />
+
+  </a>
+    <img src="./assets/rhce.png" width="120" alt="RHCE" />
   </a>
 </p>
 
