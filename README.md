@@ -18,9 +18,7 @@ automation, and AWS.
   </a>
 </p>
 
-<p align="center">
-  <a href="https://www.credly.com/users/mohamed-massous">View all certifications on Credly →</a>
-</p>
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="2a290e1d-6aa2-44cc-8a69-985816845055" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 
 ## Projects
 
