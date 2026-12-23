@@ -5,22 +5,25 @@ University**, interested in Linux administration, infrastructure
 automation, and AWS.
 
 
-## 🏆 Certifications
+
+<h2>🏆 Certifications</h2>
 
 <p align="center">
   <a href="https://www.credly.com/badges/07623716-ce8c-4b42-b3d8-b7ddaf61db20">
-    <img src="https://images.credly.com/size/160x160/images/07623716-ce8c-4b42-b3d8-b7ddaf61db20/image.png" width="120" alt="RHCSA" />
+    <img src="./assets/certifications/rhcsa.png" width="120" alt="RHCSA">
   </a>
   <a href="https://www.credly.com/badges/2a290e1d-6aa2-44cc-8a69-985816845055">
-    <img src="https://images.credly.com/size/160x160/images/2a290e1d-6aa2-44cc-8a69-985816845055/image.png" width="120" alt="RHCE" />
+    <img src="./assets/certifications/rhce.png" width="120" alt="RHCE">
   </a>
   <a href="https://www.credly.com/badges/88efa5dd-6c7c-4c06-9e72-798bbf46a98c">
-    <img src="https://images.credly.com/size/160x160/images/88efa5dd-6c7c-4c06-9e72-798bbf46a98c/image.png" width="120" alt="AWS Cloud Practitioner" />
+    <img src="./assets/certifications/aws-ccp.png" width="120" alt="AWS CCP">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.credly.com/users/mohamed-massous">View all certifications on Credly →</a>
+  <a href="https://www.credly.com/users/mohamed-massous">
+    View all certifications on Credly →
+  </a>
 </p>
 
 ## Projects
