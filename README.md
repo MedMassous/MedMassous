@@ -6,7 +6,7 @@ automation, and AWS.
 
 
 
-<h2>🏆 Certifications</h2>
+## Certifications
 
 <p align="center">
     <img src="./assets/rhcsa.png" width="120" alt="RHCSA" />
