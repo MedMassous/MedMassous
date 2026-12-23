@@ -10,13 +10,13 @@ automation, and AWS.
 
 <p align="center">
   <a href="https://www.credly.com/badges/07623716-ce8c-4b42-b3d8-b7ddaf61db20">
-    <img src="https://img.shields.io/badge/Red_Hat-RHCSA-red?logo=redhat&logoColor=white" alt="Red Hat RHCSA" />
+    <img src="./assets/rhcsa.png" width="120" alt="RHCSA" />
   </a>
   <a href="https://www.credly.com/badges/2a290e1d-6aa2-44cc-8a69-985816845055">
-    <img src="https://img.shields.io/badge/Red_Hat-RHCE-red?logo=redhat&logoColor=white" alt="Red Hat RHCE" />
+    <img src="./assets/rhce.png" width="120" alt="RHCE" />
   </a>
   <a href="https://www.credly.com/badges/88efa5dd-6c7c-4c06-9e72-798bbf46a98c">
-    <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-orange?logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+    <img src="./assets/aws-ccp.png" width="120" alt="AWS Certified Cloud Practitioner" />
   </a>
 </p>
 
