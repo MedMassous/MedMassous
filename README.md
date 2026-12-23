@@ -10,20 +10,18 @@ automation, and AWS.
 
 <p align="center">
   <a href="https://www.credly.com/badges/07623716-ce8c-4b42-b3d8-b7ddaf61db20">
-    <img src="./assets/certifications/rhcsa.png" width="120" alt="RHCSA">
+    <img src="https://img.shields.io/badge/Red_Hat-RHCSA-red?logo=redhat&logoColor=white" alt="Red Hat RHCSA" />
   </a>
   <a href="https://www.credly.com/badges/2a290e1d-6aa2-44cc-8a69-985816845055">
-    <img src="./assets/certifications/rhce.png" width="120" alt="RHCE">
+    <img src="https://img.shields.io/badge/Red_Hat-RHCE-red?logo=redhat&logoColor=white" alt="Red Hat RHCE" />
   </a>
   <a href="https://www.credly.com/badges/88efa5dd-6c7c-4c06-9e72-798bbf46a98c">
-    <img src="./assets/certifications/aws-ccp.png" width="120" alt="AWS CCP">
+    <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-orange?logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.credly.com/users/mohamed-massous">
-    View all certifications on Credly →
-  </a>
+  <a href="https://www.credly.com/users/mohamed-massous">View all certifications on Credly →</a>
 </p>
 
 ## Projects
