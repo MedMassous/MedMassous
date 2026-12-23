@@ -28,6 +28,11 @@ public-service offices.
 -   AWS fundamentals and cloud infrastructure
 -   Cloud support and infrastructure operations
 
+## Certifications
+
+[![Credly](https://img.shields.io/badge/Credly-View%20My%20Certifications-orange?logo=credly)](https://www.credly.com/users/mohamed-massous)
+
+
 ### 📄 My CV
 
 - 🇬🇧 [English Version](https://docs.google.com/document/d/19foZptitWKL7FhptMP2eklhTHYpHYGcGOl-D4qQmL_o/edit?usp=sharing)
