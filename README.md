@@ -4,11 +4,24 @@ I'm a Cloud Infrastructure Management engineering student at **TEK-UP
 University**, interested in Linux administration, infrastructure
 automation, and AWS.
 
-## Certifications
 
--   **Red Hat Certified System Administrator (RHCSA)**
--   **Red Hat Certified Engineer (RHCE) --- Ansible**
--   **AWS Certified Cloud Practitioner**
+## 🏆 Certifications
+
+<p align="center">
+  <a href="https://www.credly.com/badges/07623716-ce8c-4b42-b3d8-b7ddaf61db20">
+    <img src="https://images.credly.com/size/160x160/images/07623716-ce8c-4b42-b3d8-b7ddaf61db20/image.png" width="120" alt="RHCSA" />
+  </a>
+  <a href="https://www.credly.com/badges/2a290e1d-6aa2-44cc-8a69-985816845055">
+    <img src="https://images.credly.com/size/160x160/images/2a290e1d-6aa2-44cc-8a69-985816845055/image.png" width="120" alt="RHCE" />
+  </a>
+  <a href="https://www.credly.com/badges/88efa5dd-6c7c-4c06-9e72-798bbf46a98c">
+    <img src="https://images.credly.com/size/160x160/images/88efa5dd-6c7c-4c06-9e72-798bbf46a98c/image.png" width="120" alt="AWS Cloud Practitioner" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/users/mohamed-massous">View all certifications on Credly →</a>
+</p>
 
 ## Projects
 
@@ -27,11 +40,6 @@ public-service offices.
 -   Ansible automation
 -   AWS fundamentals and cloud infrastructure
 -   Cloud support and infrastructure operations
-
-## Certifications
-
-[![Credly](https://img.shields.io/badge/Credly-View%20My%20Certifications-orange?logo=credly)](https://www.credly.com/users/mohamed-massous)
-
 
 ### 📄 My CV
 
