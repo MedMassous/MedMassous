@@ -3,10 +3,6 @@
 
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)  ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) 
 
-![Cloud Infrastructure](https://img.shields.io/badge/Focus-Cloud_Infrastructure-2ea44f?style=flat-square)
-![Linux Administration](https://img.shields.io/badge/Interest-Linux_Administration-FCC624?style=flat-square)
-
-
 # Hi, I'm Mohamed Massous
 
 I'm a Cloud Infrastructure Management engineering student at **TEK-UP University**, specializing in Linux system administration, Red Hat technologies, and infrastructure automation.
