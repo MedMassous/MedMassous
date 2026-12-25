@@ -9,10 +9,9 @@
 
 # Hi, I'm Mohamed Massous
 
-I'm a Cloud Infrastructure Management engineering student at **TEK-UP
-University**, interested in Linux administration, infrastructure
-automation, and AWS.
+I'm a Cloud Infrastructure Management engineering student at **TEK-UP University**, specializing in Linux system administration, Red Hat technologies, and infrastructure automation.
 
+Focused on managing Linux servers, troubleshooting system issues, and automating administrative tasks using Bash and Ansible.
 
 
 ## Certifications
@@ -27,20 +26,36 @@ automation, and AWS.
 
 ### [CloudOps Manager](https://github.com/MedMassous/cloudops-manager)
 
-A cloud infrastructure management platform built with **NestJS, Next.js, PostgreSQL, Docker, and AWS**. Features server and application management, monitoring, alerts, authentication, and role-based access control.
+A cloud infrastructure management platform built with **NestJS, Next.js, PostgreSQL, Docker, and AWS**.
 
-### [Doura --- Smart Virtual Queue Platform](https://github.com/Houssemchabbeh/Doura-Smart-Virtual-Queue-Platform-for-Public-Services)
+- Infrastructure provisioning using Terraform
+- Docker-based application deployment on AWS EC2
+- Server and application management
+- Infrastructure monitoring and alert management
+- Role-based access control
 
-A serverless platform concept for helping citizens manage queues at
-public-service offices.
+### [Doura – Smart Virtual Queue Platform](https://github.com/Houssemchabbeh/Doura-Smart-Virtual-Queue-Platform-for-Public-Services)
 
-## Current interests
+A serverless platform concept built with AWS services to manage virtual queues for public-service offices.
 
--   Linux and RHEL administration
--   Ansible automation
--   AWS fundamentals and cloud infrastructure
--   Cloud support and infrastructure operations
+## Technical Skills
 
+- **Linux Administration:** RHEL 9, systemd, SELinux, LVM, User & Group Management, File Permissions, Package Management, System Services
+- **Automation & Scripting:** Ansible, Bash, YAML
+- **Networking:** TCP/IP, DNS, SSH, firewalld
+- **Containers:** Docker, Podman
+- **Infrastructure as Code:** Terraform
+- **Cloud:** AWS (EC2, S3, IAM, VPC)
+- **Tools:** Git, GitHub
+  
+## Currently Learning
+
+- Advanced RHEL administration
+- Ansible automation and configuration management
+- Linux system troubleshooting
+- Server security and hardening
+- Linux monitoring and performance management
+  
 ###  My CV
 
 - 🇬🇧 [English Version](https://docs.google.com/document/d/19foZptitWKL7FhptMP2eklhTHYpHYGcGOl-D4qQmL_o/edit?usp=sharing)
@@ -50,3 +65,6 @@ public-service offices.
 
 ## GitHub Statistics
 ![](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/highcontrast/3-stats.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/highcontrast/3-stats.svg" alt="GitHub Statistics" />
+</p>
