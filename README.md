@@ -2,9 +2,11 @@
   <img src="https://komarev.com/ghpvc/?username=MedMassous&label=Profile%20Views&color=0e75b6&style=flat" alt="MedMassous" />
 </p>
 
-![AWS](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?logo=amazonaws&logoColor=white&style=flat-square)
-![RHCSA](https://img.shields.io/badge/Red%20Hat-RHCSA%20%7C%20RHCE-EE0000?logo=redhat&logoColor=white&style=flat-square)
+[![AWS CCP](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](YOUR_AWS_CREDLY_URL)
 
+[![RHCSA](https://img.shields.io/badge/Red_Hat-RHCSA-EE0000?style=flat-square&logo=redhat)](YOUR_RHCSA_CREDLY_URL)
+
+[![RHCE](https://img.shields.io/badge/Red_Hat-RHCE-EE0000?style=flat-square&logo=redhat)](YOUR_RHCE_CREDLY_URL)
 # Hi, I'm Mohamed Massous
 
 I'm a Cloud Infrastructure Management engineering student at **TEK-UP
