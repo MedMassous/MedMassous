@@ -1,4 +1,6 @@
-![Profile Views](https://komarev.com/ghpvc/?username=MedMassous&label=PROFILE+VIEWS&color=2ea44f&style=flat-square)
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=MedMassous&label=Profile%20Views&color=0e75b6&style=flat" alt="MedMassous" />
+</p>
 
 # Hi, I'm Mohamed Massous
 
