@@ -3,6 +3,7 @@
 </p>
 
 ![AWS](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?logo=amazonaws&logoColor=white&style=flat-square)
+![RHCSA](https://img.shields.io/badge/Red%20Hat-RHCSA%20%7C%20RHCE-EE0000?logo=redhat&logoColor=white&style=flat-square)
 
 # Hi, I'm Mohamed Massous
 
