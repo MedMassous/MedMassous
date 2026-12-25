@@ -64,7 +64,6 @@ A serverless platform concept built with AWS services to manage virtual queues f
 - [Connect with me on LinkedIn](https://www.linkedin.com/in/massous-med)
 
 ## GitHub Statistics
-![](https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/highcontrast/3-stats.svg)
 <p align="center">
   <img src="https://raw.githubusercontent.com/MedMassous/MedMassous/main/profile-summary-card-output/highcontrast/3-stats.svg" alt="GitHub Statistics" />
 </p>
