@@ -2,9 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=MedMassous&label=Profile%20Views&color=0e75b6&style=flat" alt="MedMassous" />
 </p>
 
-![Member Since](https://img.shields.io/badge/GitHub-Member-181717?style=flat-square&logo=github)
-![Visitors](https://komarev.com/ghpvc/?username=MedMassous&style=flat-square&color=2ea44f)
-![Open Source](https://img.shields.io/badge/Open_Source-❤-2ea44f?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
 
 # Hi, I'm Mohamed Massous
 
