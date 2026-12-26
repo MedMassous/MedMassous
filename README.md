@@ -13,9 +13,9 @@ Focused on managing Linux servers, troubleshooting system issues, and automating
 ## Certifications
 
 <p align="center">
-    <img src="./assets/rhcsa.png" width="120" alt="RHCSA" />
-    <img src="./assets/aws-ccp.png" width="120" alt="AWS Certified Cloud Practitioner" />
-    <img src="./assets/rhce.png" width="120" alt="RHCE" />
+    <img src="./assets/rhcsa.png" width="210" alt="RHCSA" />
+    <img src="./assets/aws-ccp.png" width="210" alt="AWS Certified Cloud Practitioner" />
+    <img src="./assets/rhce.png" width="216" alt="RHCE" />
 
 
 ## Projects
