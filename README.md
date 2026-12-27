@@ -14,8 +14,12 @@ Focused on managing Linux servers, troubleshooting system issues, and automating
 
 <p align="center">
     <img src="./assets/rhce.png" width="150" style="max-width: 100%;" alt="RHCE" /><img src="./assets/rhcasa.png" width="150" style="max-width: 100%;" alt="RHCASA" /><img src="./assets/rhcsa.png" width="150" style="max-width: 100%;" alt="RHCSA" /><img src="./assets/aws-ccp.png" width="150" style="max-width: 100%;" alt="AWS Certified Cloud Practitioner" />
-
-
+</p>
+<p align="center">
+    <a href="https://www.credly.com/users/mohamed-massous" target="_blank">
+        <img src="https://img.shields.io/badge/Credly-View%20All%20Certifications-orange?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Profile" />
+    </a>
+</p>
 ## Projects
 
 ### [CloudOps Manager](https://github.com/MedMassous/cloudops-manager)
