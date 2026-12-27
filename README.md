@@ -20,6 +20,7 @@ Focused on managing Linux servers, troubleshooting system issues, and automating
         <img src="https://img.shields.io/badge/Credly-View%20All%20Certifications-orange?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Profile" />
     </a>
 </p>
+
 ## Projects
 
 ### [CloudOps Manager](https://github.com/MedMassous/cloudops-manager)
